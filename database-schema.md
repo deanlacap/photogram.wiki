@@ -1,0 +1,56 @@
+## `Users`
+| Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `username`        | string    | not null, unique, indexed      |
+| `email`           | string    | not null, unique, indexed      |
+| `session_token`   | string    | not null, unique, indexed      |
+| `password_digest` | string    | not null                       |
+| `profile_image_url` | string    |                        |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `Images`
+| Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `user_id`         | integer   | not null, foreign key, indexed |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `Image Likes`
+| Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `user_id`        | integer    | not null, foreign_key, indexed      |
+| `image_id`        | integer    | not null, foreign_key, indexed      |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `Captions`
+| Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `user_id`        | integer    | not null, foreign_key, indexed      |
+| `image_id`           | integer    | not null, foreign_key, indexed      |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `Comments`
+| Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `user_id`        | integer    | not null, foreign key, indexed      |
+| `image_id`           | integer    | not null, foreign key, indexed      |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `Comment Likes`
+| Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `user_id`        | integer    | not null, foreign_key, indexed      |
+| `image_id`           | integer    | not null, foreign_key, indexed      |
+| `comment_id`        | integer    | not null, foreign_key, indexed      |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
