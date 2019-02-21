@@ -125,6 +125,13 @@
         comment_id: 3
       }
     }
+  },
+    errors: {
+    login: ["Incorrect username/password combination"],
+    comment: ["Comment cannot be blank."]
+  },
+  session: {
+    current_user_id: 3
   }
 };
 ```
