@@ -6,7 +6,8 @@
 | `email`           | string    | not null, unique, indexed      |
 | `session_token`   | string    | not null, unique, indexed      |
 | `password_digest` | string    | not null                       |
-| `profile_image_url` | string    |                        |
+| `display_name` | string |
+| `profile_image_url` | string    |                        
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
