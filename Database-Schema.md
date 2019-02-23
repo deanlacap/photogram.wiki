@@ -1,3 +1,4 @@
+# `Schema`
 ## `Users`
 | Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -20,6 +21,7 @@
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `user_id`         | integer   | not null, foreign key, indexed |
+| `caption` | string | 
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -29,16 +31,6 @@
 | `id`              | integer   | not null, primary key, indexed |
 | `user_id`        | integer    | not null, foreign_key, indexed      |
 | `image_id`        | integer    | not null, foreign_key, indexed      |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-## `Captions`
-| Column            | Data Type | Details                        |
-|-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, primary key, indexed |
-| `user_id`        | integer    | not null, foreign_key, indexed      |
-| `image_id`           | integer    | not null, foreign_key, indexed      |
-| `body` | text | not null
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -56,6 +48,27 @@
 | Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
+| `user_id`        | integer    | not null, foreign_key, indexed      |
+| `image_id`           | integer    | not null, foreign_key, indexed      |
+| `comment_id`        | integer    | not null, foreign_key, indexed      |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+# `Associations`
+## `Users`
+| Association     | Primary Key | Foreign Key | Class Name
+|-------------------|-----------|---------------|-----------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `user_id`        | integer    | not null, foreign_key, indexed      |
+| `image_id`           | integer    | not null, foreign_key, indexed      |
+| `comment_id`        | integer    | not null, foreign_key, indexed      |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `Images`
+| Association     | Primary Key | Foreign Key | Class Name
+|-------------------|-----------|---------------|-----------------|
+| `belongs_to :user`   | :id   | :user_id | :User
 | `user_id`        | integer    | not null, foreign_key, indexed      |
 | `image_id`           | integer    | not null, foreign_key, indexed      |
 | `comment_id`        | integer    | not null, foreign_key, indexed      |
