@@ -58,19 +58,16 @@
 ## `Users`
 | Association     | Primary Key | Foreign Key | Class Name
 |-------------------|-----------|---------------|-----------------|
-| `id`              | integer   | not null, primary key, indexed |
-| `user_id`        | integer    | not null, foreign_key, indexed      |
-| `image_id`           | integer    | not null, foreign_key, indexed      |
-| `comment_id`        | integer    | not null, foreign_key, indexed      |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| `has_many`              | :id   | :user_id | :Images
+
 
 ## `Images`
 | Association     | Primary Key | Foreign Key | Class Name
 |-------------------|-----------|---------------|-----------------|
 | `belongs_to :user`   | :id   | :user_id | :User
-| `user_id`        | integer    | not null, foreign_key, indexed      |
-| `image_id`           | integer    | not null, foreign_key, indexed      |
-| `comment_id`        | integer    | not null, foreign_key, indexed      |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+
+## `Images Likes`
+| Association     | Primary Key | Foreign Key | Class Name
+|-------------------|-----------|---------------|-----------------|
+| `belongs_to :user`   | :id   | :user_id | :User
+| `belongs_to :image`   | :id   | :image_id | :Image
