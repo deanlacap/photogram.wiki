@@ -6,8 +6,12 @@
 | `email`           | string    | not null, unique, indexed      |
 | `session_token`   | string    | not null, unique, indexed      |
 | `password_digest` | string    | not null                       |
-| `display_name` | string |
-| `profile_image_url` | string    |                        
+| `website` | string |
+| `bio` | string | limit: 150
+| `display_name` | string | limit: 30
+| `image_url` | string    |
+| `gender` | string |   
+| `phone_number` | limit: 12                    
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
