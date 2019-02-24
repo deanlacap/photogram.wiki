@@ -10,7 +10,6 @@
 | `website` | string |
 | `bio` | string | limit: 150
 | `display_name` | string | limit: 30
-| `image_url` | string    |
 | `gender` | string |   
 | `phone_number` | string | limit: 12                    
 | `created_at`      | datetime  | not null                       |
