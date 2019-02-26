@@ -20,5 +20,10 @@
 * `PATCH api/posts/:id` - updates a post and persists new data to back-end database 
 * `DELETE api/posts/:id` - removes a post from the back-end database
 
+### `comments`
+
+* `POST api/posts` - persists new comment to back-end database
+* `PATCH api/posts/:id` - updates a post and persists new data to back-end database 
+* `DELETE api/posts/:id` - removes a post from the back-end database
 
 
