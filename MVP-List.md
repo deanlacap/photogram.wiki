@@ -8,7 +8,7 @@ Photogram (Instagram Clone) is a social media application where users can public
 
 * Users can sign up, sign in, and sign out
 * Users can use a demo sign in to try the site
-* Users can't user certain features without logging in
+* Users can't use certain features without logging in
 
 ### Image Posts (3/2/2019, 2 days)
 
