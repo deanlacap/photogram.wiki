@@ -42,6 +42,6 @@ Photogram (Instagram Clone) is a social media application where users can public
 * Logged in users can see who they are following
 * Logged in users can see who is following them
 * Logged in users have a private dashboard that displays their posts and posts of users they are following
-*Logged in users have a profile that displays all of their posts
+* Logged in users have a profile that displays all of their posts
 
 ### Production README (3/8/2019, 1 day)
