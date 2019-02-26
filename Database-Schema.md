@@ -11,7 +11,7 @@
 | `bio` | string | limit: 150
 | `display_name` | string | limit: 30
 | `gender` | string |   
-| `phone_number` | string | limit: 12                    
+| `phone_number` | string | limit: 15                   
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
