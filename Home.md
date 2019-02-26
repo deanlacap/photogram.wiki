@@ -6,3 +6,5 @@ Photogram (Instagram Clone) is a social media application where users can public
 * [Sample State](https://github.com/deanlacap/Instagram-Clone/wiki/Sample-State)
 
 * [MVP List](https://github.com/deanlacap/Instagram-Clone/wiki/MVP-List)
+
+[Front End Routes](https://github.com/deanlacap/Instagram-Clone/wiki/Front-end-Routes)
