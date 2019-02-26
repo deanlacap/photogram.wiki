@@ -20,6 +20,14 @@
 * `/:username`
   * Profile Page 
   * Post Index 
+* `/posts/new`
+  * Post Form 
+* `/posts/:postId`
+  * Post Show 
+* `posts/:postId/edit`
+  * Edit Post 
+* `/saved`
+  * Saved Posts Index
 
 
 
