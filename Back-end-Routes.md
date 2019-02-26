@@ -1,6 +1,6 @@
 ### HTML 
 
-* GET / StaticPagesController#root 
+* `GET /` StaticPagesController#root 
 
 ### API Endpoints 
 
@@ -23,7 +23,7 @@
 ### `comments`
 
 * `POST api/posts` - persists new comment to back-end database
-* `PATCH api/posts/:id` - updates a post and persists new data to back-end database 
-* `DELETE api/posts/:id` - removes a post from the back-end database
+* `PATCH api/posts/:id` - updates a comment and persists new data to back-end database 
+* `DELETE api/posts/:id` - removes a comment from the back-end database
 
 
