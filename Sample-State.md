@@ -126,7 +126,7 @@
       }
     }
   },
-    errors: {
+  errors: {
     login: ["Incorrect username/password combination"],
     comment: ["Comment cannot be blank."]
   },
