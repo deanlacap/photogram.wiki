@@ -5,30 +5,21 @@
       1: {
         id: 1,
         username: "betapark",
-        email: "joseph@appacademy.io",
-        profile_image_url: "www.josepheatssubway.com/photos/5"
       },
       2: {
         id: 2,
-        username: "photospammer",
-        email: "gregory.russell@email.com",
       },
       3: {
         id: 3,
         username: "BetsyPhotography",
-        email: "betsy@betsyphotography.com",
-        profile_image_url: "www.betsyphotography.com/photos/1"
       },
       4: {
         id: 4,
         username: "_dyong",
-        email: "darren@appacademy.io",
-        profile_image_url: "www.darrensocool.com/photos/3"
       },
       5: {
         id: 5,
         username: "pokemontrainer",
-        email: "yoni@appacademy.io"
       }
     },
     images: {
