@@ -8,6 +8,7 @@
       },
       2: {
         id: 2,
+        username: "gregmatthews"
       },
       3: {
         id: 3,
