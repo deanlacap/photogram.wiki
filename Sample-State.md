@@ -45,7 +45,7 @@
         user_id: 4
       }
     },
-    image_likes: {
+    imageLikes: {
       1: {
         id: 1,
         user_id: 2,
@@ -83,7 +83,7 @@
         body: "Dinner date!"
       }
     },
-    Comments: {
+    comments: {
       1: {
         id: 1,
         user_id: 5,
@@ -103,7 +103,7 @@
         body: "Food looks good!"
       },
     },
-      comment_likes: {
+      commentLikes: {
       1: {
         id: 1,
         user_id: 2,
