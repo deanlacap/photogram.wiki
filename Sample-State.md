@@ -23,7 +23,7 @@
         username: "pokemontrainer",
       }
     },
-    images: {
+    posts: {
       1: {
         id: 1,
         user_id: 3,
