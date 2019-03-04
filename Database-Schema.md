@@ -28,10 +28,11 @@
 | Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `user_id`        | integer    | not null, foreign_key, indexed      |
+| `liker_id`        | integer    | not null, foreign_key, indexed      |
 | `post_id`        | integer    | not null, foreign_key, indexed      |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+|`liker_id, post_id`| | unique, indexed |
 
 ## `Comments`
 | Column            | Data Type | Details                        |
@@ -47,10 +48,11 @@
 | Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `user_id`        | integer    | not null, foreign_key, indexed      |
+| `liker_id`        | integer    | not null, foreign_key, indexed      |
 | `comment_id`        | integer    | not null, foreign_key, indexed      |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+|`liker_id, comment_id` | | unique, indexed |
 
 # `Associations`
 ## `Users`
