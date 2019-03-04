@@ -58,8 +58,8 @@
 ## `Users`
 | Association     | Primary Key | Foreign Key | Class Name
 |-------------------|-----------|---------------|-----------------|
-| `has_many :posts` | :id  | :user_id | :Image
-| `has_many :post_likes` | :id | :user_id | :ImageLike
+| `has_many :posts` | :id  | :user_id | :Post
+| `has_many :post_likes` | :id | :user_id | :PostLike
 | `has_many :comments` | :id | :user_id | :Comment 
 | `has_many :comment_likes` | :id | :user_id | :CommentLike 
 
@@ -67,20 +67,20 @@
 | Association     | Primary Key | Foreign Key | Class Name
 |-------------------|-----------|---------------|-----------------|
 | `belongs_to :user`   | :id   | :user_id | :User 
-| `has_many :likes` | :id | :image_id | :Image 
-| `has_many :comments` | :id | :image_id | :Comment 
+| `has_many :likes` | :id | :post_id | :PostLike 
+| `has_many :comments` | :id | :post_id | :Comment 
 
 ## `Post Likes`
 | Association     | Primary Key | Foreign Key | Class Name
 |-------------------|-----------|---------------|-----------------|
 | `belongs_to :user`   | :id   | :user_id | :User
-| `belongs_to :post`   | :id   | :image_id | :Image
+| `belongs_to :post`   | :id   | :post_id | :Post
 
 ## `Comments`
 | Association     | Primary Key | Foreign Key | Class Name
 |-------------------|-----------|---------------|-----------------|
 | `belongs_to :user`   | :id   | :user_id | :User
-| `belongs_to :post`   | :id   | :image_id | :Image
+| `belongs_to :post`   | :id   | :image_id | :Post
 | `has_many :likes` | :id | :comment_id | :Comment 
 
 ## `Comment Likes`
